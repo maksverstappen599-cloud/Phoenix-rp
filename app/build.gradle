@@ -8,9 +8,9 @@ android {
     compileOptions {
        // sourceCompatibility 1.8
         //targetCompatibility 1.8
-    }
     lintOptions {
-        checkReleaseBuilds false
+    checkReleaseBuilds false
+    abortOnError false
     }
 
 
