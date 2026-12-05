@@ -5,14 +5,14 @@ android {
     compileSdkVersion 30
     buildToolsVersion "30.0.1"
 
-    compileOptions {
-       // sourceCompatibility 1.8
-        //targetCompatibility 1.8
-    lintOptions {
-    checkReleaseBuilds false
-    abortOnError false
+     compileOptions {
+        // sourceCompatibility 1.8
+        // targetCompatibility 1.8
     }
-
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
 
     defaultConfig {
         minSdkVersion 19
