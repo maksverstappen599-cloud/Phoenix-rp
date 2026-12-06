@@ -5,7 +5,7 @@ import retrofit2.converter.gson.GsonConverterFactory;
 
 public class ApiService {
     // Прямая ссылка Dropbox на архив кеша PHOENIX RP. Файл скачивается под именем cache.zip.
-    public static final String CACHE_DOWNLOAD_URL = "https://www.dropbox.com/scl/fi/8sugqu1ze1nnzzmd7z0pi/blackrussia.online.zip?rlkey=cv23fk9p3vgsuxg855wnwj3sd&st=iwue9kb1&dl=1";
+    public static final String CACHE_DOWNLOAD_URL = "https://www.dropbox.com/scl/fi/wpae7n95enu5geau62nbh/BlackRussia.zip?rlkey=pscvvgnuqldzdwnt3q8bshi34&st=dn5rt8ih&dl=1";
     private static ApiService instance;
     private Retrofit retrofit = new Retrofit.Builder().baseUrl("https://brussia-new.reactnet.site/").addConverterFactory(GsonConverterFactory.create()).build();
 
