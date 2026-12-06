@@ -1,0 +1,13 @@
+PHOENIX RP - patched Android Java project
+
+Changes in this patch:
+- Launcher display name changed to PHOENIX RP.
+- Main LoaderActivity downloads the cache from the supplied Dropbox direct-download URL.
+- The download is always saved locally as Downloads/cache.zip, matching the extraction code.
+- The older LoaderFragment download path was updated to the same URL and filename.
+- Existing game data directory /storage/emulated/0/BlackRussia is intentionally preserved because MainActivity and the game integration currently expect it.
+- Existing applicationId com.blackrussia.game is intentionally preserved for native/JNI compatibility.
+
+IMPORTANT: The Dropbox archive could not be fetched from the build environment, so its internal ZIP structure has NOT been verified. The current launcher extracts the ZIP contents into the shared storage root. For the existing game check to pass, the archive should contain BlackRussia/texdb/gta3.img (or otherwise be adapted to the actual game path). Do not rename the internal BlackRussia folder until native game path references are audited.
+
+Build compatibility: this project declares Android Gradle Plugin 7.0.4 and Gradle wrapper 7.2. The system Gradle 9.9.3 installed in Termux is not the project's declared wrapper version.

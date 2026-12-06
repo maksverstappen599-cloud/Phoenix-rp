@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:id="@+id/taxi_main"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent">
+
+	<FrameLayout
+		android:layout_width="560.0dip"
+		android:layout_height="320.0dip"
+		android:layout_gravity="center"
+		android:background="@drawable/br_taxi_display">
+
+		<ScrollView
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent"
+			android:layout_margin="20.0dip">
+
+			<LinearLayout
+				android:layout_width="fill_parent"
+				android:layout_height="fill_parent"
+				android:orientation="vertical">
+
+				<RelativeLayout
+					android:layout_width="fill_parent"
+					android:layout_height="fill_parent"
+					android:layout_marginTop="5.0dip"
+					android:paddingLeft="20.0dip"
+					android:paddingRight="20.0dip">
+
+					<TextView
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_alignParentLeft="true"
+						android:layout_centerInParent="true"
+						android:fontFamily="@font/muller_bold"
+						android:gravity="center"
+						android:text="Обработка заказа"
+						android:textColor="@color/gradient2" />
+
+					<Button
+						android:id="@id/br_taxi_close"
+						android:layout_width="wrap_content"
+						android:layout_height="30.0dip"
+						android:layout_alignParentRight="true"
+						android:layout_centerInParent="true"
+						android:background="@drawable/button_red_square_vector"
+						android:gravity="center"
+						android:text="Закрыть"
+						android:textAllCaps="false"
+						android:textColor="@color/common_signin_btn_dark_text_default"
+						android:textSize="12.0sp" />
+				</RelativeLayout>
+
+				<View
+					android:layout_width="fill_parent"
+					android:layout_height="1.0dip"
+					android:layout_marginLeft="20.0dip"
+					android:layout_marginTop="5.0dip"
+					android:layout_marginRight="20.0dip"
+					android:background="@drawable/br_taxi_border_gradient" />
+
+				<LinearLayout
+					android:layout_width="wrap_content"
+					android:layout_height="fill_parent"
+					android:layout_marginTop="10.0dip"
+					android:orientation="horizontal"
+					android:paddingLeft="20.0dip">
+
+					<FrameLayout
+						android:layout_width="40.0dip"
+						android:layout_height="40.0dip"
+						android:background="@drawable/br_list_active">
+
+						<TextView
+							android:id="@id/br_taxi_mark"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_gravity="center"
+							android:fontFamily="@font/muller_bold"
+							android:gravity="center"
+							android:text="4,94"
+							android:textColor="@color/common_signin_btn_dark_text_default" />
+					</FrameLayout>
+
+					<LinearLayout
+						android:layout_width="fill_parent"
+						android:layout_height="fill_parent"
+						android:orientation="vertical"
+						android:paddingLeft="20.0dip"
+						android:weightSum="2.0">
+
+						<TextView
+							android:id="@id/br_taxi_num"
+							android:layout_width="fill_parent"
+							android:layout_height="0.0px"
+							android:layout_gravity="center"
+							android:layout_weight="1.0"
+							android:fontFamily="@font/muller_bold"
+							android:gravity="center|left"
+							android:text="Выполнено поездок за сегодня: 2312591"
+							android:textColor="@color/common_signin_btn_dark_text_default"
+							android:textSize="10.0sp" />
+
+						<TextView
+							android:id="@id/br_taxi_cash"
+							android:layout_width="fill_parent"
+							android:layout_height="0.0px"
+							android:layout_gravity="center"
+							android:layout_weight="1.0"
+							android:fontFamily="@font/muller_bold"
+							android:gravity="center|left"
+							android:text="Доход за сегодня: 2 312 591 ₽"
+							android:textColor="@color/common_signin_btn_dark_text_default"
+							android:textSize="10.0sp" />
+					</LinearLayout>
+				</LinearLayout>
+
+				<View
+					android:id="@id/view5"
+					android:layout_width="fill_parent"
+					android:layout_height="1.0dip"
+					android:layout_marginLeft="20.0dip"
+					android:layout_marginTop="15.0dip"
+					android:layout_marginRight="20.0dip"
+					android:background="@drawable/br_taxi_border_gradient" />
+
+				<RelativeLayout
+					android:layout_width="fill_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="5.0dip"
+					android:layout_marginTop="10.0dip"
+					android:layout_marginRight="5.0dip">
+
+					<LinearLayout
+						android:layout_width="fill_parent"
+						android:layout_height="fill_parent"
+						android:layout_marginLeft="15.0dip"
+						android:layout_marginRight="15.0dip"
+						android:background="@drawable/background_br_input"
+						android:orientation="vertical">
+
+						<TextView
+							android:layout_width="fill_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="10.0dip"
+							android:fontFamily="@font/muller_bold"
+							android:gravity="center"
+							android:text="Информация о заказе"
+							android:textColor="@color/common_signin_btn_dark_text_default"
+							android:textSize="12.0sp" />
+
+						<RelativeLayout
+							android:layout_width="fill_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginTop="10.0dip"
+							android:paddingLeft="30.0dip"
+							android:paddingRight="30.0dip">
+
+							<TextView
+								android:id="@id/br_taxi_type_text"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:layout_below="@id/br_taxi_type"
+								android:layout_alignLeft="@id/br_taxi_type"
+								android:layout_alignRight="@id/br_taxi_type"
+								android:fontFamily="@font/muller_bold"
+								android:text="Комфорт"
+								android:textColor="@color/common_signin_btn_dark_text_default"
+								android:textSize="12.0sp"
+								android:visibility="invisible" />
+
+							<TextView
+								android:id="@id/br_taxi_type"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:layout_below="@id/br_taxi_price"
+								android:layout_alignLeft="@id/br_taxi_price"
+								android:layout_alignRight="@id/br_taxi_price"
+								android:layout_alignParentRight="false"
+								android:fontFamily="@font/muller_bold"
+								android:text="Тип заказа:"
+								android:textColor="@color/gradient2"
+								android:textSize="10.0sp" />
+
+							<TextView
+								android:id="@id/br_taxi_start"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:layout_alignParentLeft="true"
+								android:layout_marginTop="20.0dip"
+								android:fontFamily="@font/muller_bold"
+								android:text="Начальная точка: неизвезно"
+								android:textColor="@color/common_signin_btn_dark_text_default"
+								android:textSize="10.0sp" />
+
+							<TextView
+								android:id="@id/br_taxi_end"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:layout_below="@id/br_taxi_start"
+								android:layout_alignParentLeft="true"
+								android:layout_marginTop="5.0dip"
+								android:fontFamily="@font/muller_bold"
+								android:text="Конечная точка: неизвестно"
+								android:textColor="@color/common_signin_btn_dark_text_default"
+								android:textSize="10.0sp" />
+
+							<TextView
+								android:id="@id/br_taxi_order_text"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:layout_alignParentRight="true"
+								android:layout_marginLeft="25.0dip"
+								android:layout_toEndOf="@id/br_taxi_vborder"
+								android:fontFamily="@font/muller_bold"
+								android:text="Стоимость заказа:"
+								android:textColor="@color/gradient2"
+								android:textSize="10.0sp" />
+
+							<TextView
+								android:id="@id/br_taxi_price"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:layout_below="@id/br_taxi_order_text"
+								android:layout_alignLeft="@id/br_taxi_order_text"
+								android:layout_alignParentRight="true"
+								android:layout_marginTop="5.0dip"
+								android:layout_marginBottom="5.0dip"
+								android:fontFamily="@font/muller_bold"
+								android:text="1 234 567 ₽"
+								android:textColor="@color/common_signin_btn_dark_text_default"
+								android:textSize="12.0sp" />
+
+							<View
+								android:id="@id/br_taxi_vborder"
+								android:layout_width="1.0dip"
+								android:layout_height="wrap_content"
+								android:layout_alignBottom="@id/br_taxi_type_text"
+								android:layout_alignParentTop="true"
+								android:layout_centerHorizontal="true"
+								android:background="@drawable/br_taxi_vborder_gradient" />
+						</RelativeLayout>
+
+						<TextView
+							android:id="@id/br_taxi_dist"
+							android:layout_width="fill_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="30.0dip"
+							android:layout_marginTop="10.0dip"
+							android:fontFamily="@font/muller_bold"
+							android:text="Расстояние между точками: 1 230 456 км"
+							android:textColor="@color/common_signin_btn_dark_text_default"
+							android:textSize="10.0sp" />
+
+						<TextView
+							android:id="@id/br_taxi_time"
+							android:layout_width="fill_parent"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="30.0dip"
+							android:layout_marginTop="5.0dip"
+							android:layout_marginBottom="20.0dip"
+							android:fontFamily="@font/muller_bold"
+							android:text="Приблизительное время на поездку: неизвестно"
+							android:textColor="@color/common_signin_btn_dark_text_default"
+							android:textSize="10.0sp" />
+					</LinearLayout>
+
+					<androidx.appcompat.widget.AppCompatButton
+						android:id="@id/br_taxi_next"
+						android:layout_width="30.0dip"
+						android:layout_height="30.0dip"
+						android:layout_alignParentRight="true"
+						android:layout_centerVertical="true"
+						android:background="@drawable/arrow_back"
+						android:rotation="0"
+						android:rotationY="-180" />
+
+					<androidx.appcompat.widget.AppCompatButton
+						android:id="@id/br_taxi_prev"
+						android:layout_width="30.0dip"
+						android:layout_height="30.0dip"
+						android:layout_alignParentLeft="true"
+						android:layout_centerVertical="true"
+						android:background="@drawable/arrow_back"
+						android:rotationY="-180"
+						android:scaleX="-1.0" />
+				</RelativeLayout>
+
+				<RelativeLayout
+					android:layout_width="fill_parent"
+					android:layout_height="fill_parent"
+					android:layout_marginTop="10.0dip"
+					android:layout_marginBottom="10.0dip"
+					android:paddingLeft="20.0dip">
+
+					<Button
+						android:id="@id/br_taxi_accept"
+						android:layout_width="wrap_content"
+						android:layout_height="40.0dip"
+						android:layout_centerInParent="true"
+						android:background="@drawable/donate_tile_button"
+						android:fontFamily="@font/muller_bold"
+						android:paddingLeft="10.0dip"
+						android:paddingRight="10.0dip"
+						android:text="Принять заказ"
+						android:textAllCaps="false"
+						android:textColor="@color/common_signin_btn_dark_text_default" />
+
+					<ImageView
+						android:id="@id/br_taxi_comm"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_alignParentLeft="true"
+						android:layout_centerVertical="true"
+						android:scaleX="0.5"
+						android:scaleY="0.5"
+						app:srcCompat="@drawable/br_taxi_comment" />
+				</RelativeLayout>
+			</LinearLayout>
+		</ScrollView>
+	</FrameLayout>
+</FrameLayout>
